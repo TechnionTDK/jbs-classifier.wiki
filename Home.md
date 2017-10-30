@@ -1,3 +1,4 @@
 - [[InitialProjectDescription|InitialDescription]]
 - [[Process Artifacts|ProcessArtifacts]]
 - [[Output Json Format|OutputJsonFormat]]
+- [[project closing|Project closing]]
