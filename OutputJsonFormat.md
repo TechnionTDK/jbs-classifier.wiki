@@ -4,11 +4,11 @@ You should produce one or more Jsons of the following format. Note that each Jso
 {
 	"subjects": [{
 		"uri": "https://he.wikipedia.org/wiki/עקידת_יצחק",
-		"jbo:mentions" : ["jbr:tanach-1-12-1", "jbr:tanach-1-12-2", ..., ]
+		"jbo:mentions" : ["jbr:text-tanach-1-12-1", "jbr:text-tanach-1-12-2", ..., ]
 	},
 	{
 		"uri": "https://he.wikipedia.org/wiki/מגדל_בבל",
-		"jbo:mentions" : ["jbr:tanach-1-11-1", "jbr:tanach-1-11-2", ..., ]
+		"jbo:mentions" : ["jbr:text-tanach-1-11-1", "jbr:text-tanach-1-11-2", ..., ]
 	}]
 }
 
