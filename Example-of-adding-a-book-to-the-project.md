@@ -15,7 +15,7 @@ Now We are ready for the next step:
 
 ## Second step - adding unique extractor for the new book
 
-
+After we understand the formation of our relevant sources, we need to translate it into regular expressions that can find them. We will use the Extractor class for this, and you can see the example of Sulchan Aruch in [here](https://github.com/TechnionTDK/jbs-classifier/blob/master/src/main/java/HalachaRefExtractor.java)
 
 ## Step three - checking convertion works fine
 
